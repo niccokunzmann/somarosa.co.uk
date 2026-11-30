@@ -25,6 +25,8 @@ Rather than searching for a particular experience, notice what has become
 more available to you across the journey. Where do you feel sensation?
 Where is there expression, movement or stillness? What wants to be felt?
 
+<div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/2aca52dd-9cc5-4f1a-ab90-4058b2e34edf?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
+
 ## Guided practice: Breathwork and Pleasure Alchemy
 
 This breathwork practice offers space to explore the relationship between
@@ -49,6 +51,8 @@ everyday life, relationships and your connection with yourself.
 Consider how you might make space for small moments of embodied awareness:
 pausing to feel, breathing consciously, expressing yourself through movement
 or sound, and noticing what supports a sense of aliveness and connection.
+
+<div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/747f552c-584d-4ad3-ba60-d51f0cce15dc?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
 ## Your integration practice
 
