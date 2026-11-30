@@ -8,8 +8,6 @@ weight: 6
 
 <p class="course-eyebrow">AWAKENED SENSUALITY · WEEK SIX</p>
 
-<h1>Pleasure Alchemy</h1>
-
 <p class="course-lead">
   In this final week, we bring the journey together. Through breathwork,
   movement, voice and stillness, we explore how sensual embodiment can become
@@ -42,7 +40,8 @@ In this practice we connect to heaven and earth - to consciousness/spirit and fo
 
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/0adcc64c-5c1e-4f18-8f71-573fbc717025?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
-## Integration: Bringing sensual embodiment into daily life
+## Integration
+Bringing sensual embodiment into daily life.
 
 The final part of the journey is about carrying what you have explored into
 everyday life, relationships and your connection with yourself.
