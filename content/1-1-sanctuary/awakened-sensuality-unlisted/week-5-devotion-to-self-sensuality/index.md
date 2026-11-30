@@ -7,13 +7,13 @@ weight: 5
 
 <p class="course-eyebrow">AWAKENED SENSUALITY · WEEK FIVE</p>
 
-<h1>Devotion to Self-Sensuality</h1>
-
 <p class="course-lead">
   This week is an invitation to approach your own body with devotion,
-  tenderness and attention. Through self-touch, we create time to slow down,
+  curiosity and appreciation. Through self-touch, we create time to slow down,
   listen and experience sensuality as a relationship with ourselves.
 </p>
+
+<div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/337fbff6-cf4a-48b4-92f9-d3df93762621?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
 ## This week's focus
 
@@ -35,16 +35,21 @@ boundaries and let your experience unfold in its own way.
   <iframe src="https://player.mediadelivery.net/embed/819148/b512083a-3025-4f10-a343-7b95f17b57d7?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;left:0;width:100%;height:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe>
 </div>
 
+## Ritual of the Senses
+
+A guided exploration inviting you to experience the senses as doorways into presence, connection and pleasure. Allow yourself to become more curious, receptive and available to the richness of your sensory experience.
+
+<div style="position:relative;padding-top:56.25%;overflow:hidden;border-radius:12px;">
+  <iframe src="https://player.mediadelivery.net/embed/819148/4adaa8da-1fb1-4833-973e-289cca74eaa6?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;left:0;width:100%;height:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe>
+</div>
+
 ## Your home practice
 
-Return to a simple moment of devotional self-touch during the week. Give
-yourself time without rushing, and notice how it feels to offer your body
-your own attention and care.
-
-You can keep the practice brief. What matters is the quality of presence
-you bring, not how long you spend or what you experience.
-
-## A gentle reminder
+Create a date night ritual for yourself - bring in as many of the senses as you can. 
+Smells: incense, oils, flowers...
+Sights: fabrics, low mood lighting, candles, altar, nature...
+Sounds: a beautiful playlist that brings the energy you want - soft, nourishing, expansive, enlivening... find one that suits your ritual
+Touch: soft textures, massage oil, baths, grass/flowers/trees outside...
 
 There is no ideal way to practise sensuality. Let devotion mean listening
 to yourself, respecting your boundaries and allowing your own needs to matter.
