@@ -19,15 +19,15 @@ featured: false
 <!-- WEEK TWO VIDEO INTRO -->
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/a7605e26-4e41-4dc5-a76e-c38072319e8d?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
-## Part 1: Softening through breath and sound
+## Part 1: Resourcing from the Body
 
 Begin with gentle breathing and sounding. Let the body soften rather than asking it to do more. Allow a felt-sense meditation to unfold at a pace that feels comfortable.
 
-You may explore a soft **VUUUU** sound on the exhale, noticing the vibration and allowing the out-breath to lengthen naturally. There is no need to push, strain or make the sound louder than feels right.
+You may explore a soft VUUUU sound on the exhale, noticing the vibration and allowing the out-breath to lengthen naturally. There is no need to push, strain or make the sound louder than feels right.
 
 ## Guided practice: Shakti Meditation
 
-**35 minutes**
+35 minutes
 
 Move from gentle VUUUU exhales into the Shakti meditation. Keep the practice soft and responsive. Let your body choose whether to make sound, remain quiet, move or rest.
 
@@ -46,7 +46,7 @@ Our focus now turns towards bringing compassion to shame, desire and internal re
 
 ## Guided practice: Highest Pleasure Potential
 
-**35 minutes**
+35 minutes
 
 This practice moves through spinal cord breathing, the inner smile, visualisation and an exploration of the parts that may hold you back.
 
@@ -84,7 +84,7 @@ Give yourself time to write without editing or judging what comes through.
 
 ## Homeplay
 
-**Journaling and gentle breath**
+Journaling and breath as a resource point
 
 - Continue journaling, allowing space for desires, questions and feelings to emerge without judgement.
 - Breathe gently into the body, without forcing the inhale.
