@@ -16,6 +16,11 @@ featured: false
 
 <p class="course-lead">This first week is an invitation to slow down, create a sense of safety and begin listening to the different parts of yourself. Before exploring pleasure or expansion, we practise meeting the body with curiosity, compassion and respect for our own pace.</p>
 
+<!-- WEEK ONE VIDEO INTRO -->
+<div style="position:relative;padding-top:56.25%;margin:24px 0;border-radius:12px;overflow:hidden;">
+  <iframe src="https://player.mediadelivery.net/embed/819148/24b2961a-b255-4824-93ae-9488d513add6?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;left:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe>
+</div>
+
 ## A Consecration for Your Journey
 
 Before we begin, take a moment to receive this consecration.
