@@ -14,9 +14,10 @@ featured: false
 
 <p class="course-eyebrow">AWAKENED SENSUALITY · WEEK TWO</p>
 
-<h1>Grounding into Presence</h1>
-
 <p class="course-lead">This week is an invitation to soften, slow down and bring compassion to the parts of you that may hold shame, unspoken desire or resistance. We begin gently, allowing breath and sound to support a deeper felt sense of presence.</p>
+
+<!-- WEEK TWO VIDEO INTRO -->
+<div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/a7605e26-4e41-4dc5-a76e-c38072319e8d?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
 ## Part 1: Softening through breath and sound
 
