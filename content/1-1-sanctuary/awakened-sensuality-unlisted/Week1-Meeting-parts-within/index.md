@@ -43,13 +43,11 @@ May this journey be held in the highest intention, in service of love, life and 
   <iframe src="https://player.mediadelivery.net/embed/819148/dfca8be6-76cd-4760-8012-cda82356c34b?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;left:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe>
 </div>
 
-Take a moment after watching to settle into yourself. There is nothing you need to achieve or become. Simply arrive as you are, and allow this journey to unfold in its own time.
-
 ## This week's focus
 
 - Consent, self-responsibility and the importance of honouring your own pace.
 - A trauma-aware approach, with permission to pause, adapt or opt out of any practice at any time.
-- Developing body awareness and recognising internal signals of **yes**, **no** and **neutral**.
+- Developing body awareness and recognising internal signals of yes, no and neutral.
 - Gentle breath, sounding and felt-sense meditation.
 - Using inner awareness as a compass, inspired by Gestalt principles, to listen to the different parts and needs within yourself.
 
@@ -59,7 +57,7 @@ I may use words such as *Yoni* and *Lingam* as sacred expressions when speaking 
 
 ## Complete practice: Gestalt Yoni & Heart Harmonising
 
-**Duration: 1 hour**
+Duration: 1 hour
 
 This Gestalt-inspired exploration invites you to listen inwardly and create a dialogue between your Yoni and your heart. Allow yourself to become curious about what each part may be holding, needing or communicating.
 
@@ -85,7 +83,7 @@ This practice supports gentle awareness of your nervous system and the sensation
 
 ## Homeplay: Breath & Body Scan
 
-**5–10 minutes**
+5–10 minutes
 
 1. Find a position in which you feel comfortable and supported.
 2. Allow your breathing to move naturally. There is no need to force or deepen it.
