@@ -9,7 +9,7 @@ weight: 6
 <p class="course-eyebrow">AWAKENED SENSUALITY · WEEK SIX</p>
 
 <p class="course-lead">
-  In this final week, we bring the journey together. Through breathwork,
+  In this final week, we bring the entire journey together, alchemising through breathwork,
   movement, voice and stillness, we explore how sensual embodiment can become
   part of the way we live, relate and connect with ourselves.
 </p>
