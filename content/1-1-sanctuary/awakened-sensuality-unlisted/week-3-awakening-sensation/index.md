@@ -26,25 +26,25 @@ The Wheel of Consent, developed by Betty Martin, is a simple framework for under
 
 It helps us recognise the difference between what we want to do, what we want someone else to do for us, and whose experience we are acting for.
 
-There are four roles:
+There are four roles - this can be in a sexual, sensual situation but also in ANY relational dynamic that doesn't involve touch at all.
 
 ### 1. TAKE
-**I do something for my own pleasure or experience.**
+I do something to someone else for my own pleasure or experience.
 
 I am actively choosing to explore something that feels good to me. My experience and pleasure are the focus.
 
 ### 2. GIVE
-**I do something for your pleasure or experience.**
+I do something to someone else for their pleasure or experience.
 
 I actively offer something for another person's experience, with their consent and within the boundaries we have agreed.
 
 ### 3. RECEIVE
-**I receive something for my own pleasure or experience.**
+Someone does something to me for my own pleasure or experience.
 
-I allow myself to receive something that I genuinely want, staying connected to my own sensations and experience.
+I accept to receive something that I genuinely want, staying connected to my own sensations and experience.
 
 ### 4. ALLOW
-**I let the other person do something for their experience.**
+I let the other person do something to me for their experience.
 
 I allow another person to explore something for their own experience, while remaining aware of my own boundaries and choices.
 
@@ -63,7 +63,7 @@ The Wheel helps us become more conscious of these patterns.
 
 All four roles are valid. There is no better or worse position. The invitation is to recognise which role you are in, become clearer about what you want and communicate your boundaries and desires.
 
-**A little self-enquiry:**
+A little self-enquiry:
 
 - Do I find it easier to give than to receive?
 - Do I feel comfortable taking pleasure for myself?
@@ -75,8 +75,8 @@ There are no right or wrong answers. Simply begin noticing.
 ## This week's focus
 
 We will explore the Wheel of Consent through the simple practice of waking
-the hands, bringing awareness to the distinction between **receiving touch**
-and **taking pleasure**.
+the hands, bringing awareness to the distinction between receiving touch
+and taking pleasure.
 
 Beginning with the hands, you can gradually include
 the arms and face, exploring touch in a way that feels curious, gentle and
