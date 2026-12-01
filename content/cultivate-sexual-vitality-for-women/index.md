@@ -50,7 +50,7 @@ body:has(.sr-vitality) article > header {
 }
 
 .sr-vitality .sv-kicker {
-    color: var(--sv-rust) !important;
+color: #ffcb86 !important;
     font-family: Arial, sans-serif;
     font-size: 11px;
     letter-spacing: 3px;
@@ -63,7 +63,7 @@ body:has(.sr-vitality) article > header {
 .sr-vitality .sv-lead {
     max-width: 790px;
     margin: 0 auto 42px;
-    color: #38232a !important;
+   color: #fad7b1 !important;
     font-size: clamp(18px, 2vw, 21px);
     line-height: 1.85;
     text-align: center;
@@ -93,7 +93,7 @@ body:has(.sr-vitality) article > header {
 }
 
 .sr-vitality p {
-    color: #38232a !important;
+    color: #fad7b1 !important;
     font-size: 16px;
     line-height: 1.85;
     margin: 0 0 17px;
@@ -102,7 +102,7 @@ body:has(.sr-vitality) article > header {
     color: #69283f !important;
 }
 .sr-vitality .sv-panel p {
-    color: #38232a !important;
+  color: #fad7b1 !important;
 }
 .sr-vitality .sv-panel p:last-child {
     margin-bottom: 0;
@@ -146,7 +146,7 @@ body:has(.sr-vitality) article > header {
     max-width: 760px;
     margin-left: auto;
     margin-right: auto;
-    color: #38232a !important;
+    color: #fad7b1 !important;
 }
 
 /* TESTIMONIAL: DARK BACKGROUND, LIGHT TEXT */
