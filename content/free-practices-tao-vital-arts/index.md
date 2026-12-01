@@ -215,7 +215,11 @@ Explore the relationship between ancient Taoist wisdom, conscious embodiment and
 Exploring embodiment, somatic awareness, Taoist practices and conscious connection.
 
 
+
+{{< rawhtml >}}
+
 <!-- SOMAROSA COURSES BANNER -->
+
 <div class="courses-deeper-banner">
   <a href="https://somarosa.co.uk/courses/"
      aria-label="Explore all Somarosa courses and trainings">
@@ -262,6 +266,7 @@ Exploring embodiment, somatic awareness, Taoist practices and conscious connecti
 }
 </style>
 
+{{< /rawhtml >}}
 
 {{< tao-seo-schema >}}
 
