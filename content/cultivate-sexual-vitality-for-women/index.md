@@ -45,7 +45,7 @@ body:has(.sr-vitality) article > header {
 .sr-vitality .sv-content {
     width: 100%;
     padding: 0 28px;
-    background: #9f3946;
+    background: #69283f;
     color: #38232a;
 }
 

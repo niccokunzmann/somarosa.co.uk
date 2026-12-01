@@ -261,9 +261,19 @@ featured: false
 </div>
 
 {{< rawhtml >}}
+
 <!-- AWAKENED SENSUALITY PROMOTIONAL BANNER -->
 
 <div class="ss-awakened-banner">
+
+    <img
+        class="ss-awakened-image"
+        src="/img/page-banners/awakened-sensuality-banner.png"
+        alt="Awakened Sensuality, a six-week journey into feminine embodiment and pleasure"
+        loading="lazy"
+    >
+
+    <div class="ss-awakened-overlay"></div>
 
     <div class="ss-awakened-content">
 
@@ -275,9 +285,9 @@ featured: false
 
         <p>
             What if you could experience a deeper connection with your body, awaken your sensuality and expand your capacity for pleasure?
+        </p>
 
-            <br><br>
-
+        <p>
             Awakened Sensuality is a six-week journey inviting you to explore your feminine embodiment, reconnect with your pleasure and cultivate a more vibrant, expressed and embodied way of being.
         </p>
 
@@ -288,5 +298,128 @@ featured: false
         </a>
 
     </div>
-{{< /rawhtml >}}
 </div>
+
+<style>
+.ss-awakened-banner {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 480px;
+    margin: 70px auto 45px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(45, 8, 17, 0.25);
+    display: flex;
+    align-items: center;
+    background: #650018;
+}
+
+.ss-awakened-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.ss-awakened-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(75, 0, 20, 0.35) 0%,
+        rgba(75, 0, 20, 0.15) 48%,
+        rgba(75, 0, 20, 0) 75%
+    );
+}
+
+.ss-awakened-content {
+    position: relative;
+    z-index: 2;
+    width: 55%;
+    max-width: 620px;
+    padding: 55px 45px;
+    color: #ffcb86;
+}
+
+.ss-awakened-eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    color: #ffcb86;
+}
+
+.ss-awakened-content h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+    margin: 0 0 24px;
+    color: #ffcb86;
+}
+
+.ss-awakened-content p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+    color: #fff0df;
+}
+
+.ss-awakened-button {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 15px 25px;
+    background: #ffcb86;
+    color: #650018 !important;
+    text-decoration: none !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.ss-awakened-button:hover {
+    background: #fff0df;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 700px) {
+    .ss-awakened-banner {
+        min-height: 600px;
+        align-items: flex-end;
+        margin: 45px auto 30px;
+    }
+
+    .ss-awakened-image {
+        object-position: 65% center;
+    }
+
+    .ss-awakened-overlay {
+        background: linear-gradient(
+            0deg,
+            rgba(75, 0, 20, 0.98) 0%,
+            rgba(75, 0, 20, 0.88) 48%,
+            rgba(75, 0, 20, 0.05) 100%
+        );
+    }
+
+    .ss-awakened-content {
+        width: 100%;
+        max-width: none;
+        padding: 35px 25px;
+    }
+
+    .ss-awakened-content h2 {
+        font-size: 34px;
+    }
+
+    .ss-awakened-content p {
+        font-size: 14px;
+    }
+}
+</style>
+
+{{< /rawhtml >}}
+
