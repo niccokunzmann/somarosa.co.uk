@@ -32,7 +32,7 @@ body:has(.sr-vitality) article > header {
     --sv-orange: #d97832;
     --sv-pearl: #a9432d;
     --sv-cream: #fad7b1;
-    --sv-text: #f1dfc7;
+    --sv-text: #ffcb86;
     width: 100%;
     max-width: 1080px;
     margin: 0 auto;
@@ -45,7 +45,7 @@ body:has(.sr-vitality) article > header {
 .sr-vitality .sv-content {
     width: 100%;
     padding: 0 28px;
-    background: #f5eee8;
+    background: #9f3946;
     color: #38232a;
 }
 
