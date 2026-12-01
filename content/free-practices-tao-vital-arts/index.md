@@ -214,6 +214,55 @@ Explore the relationship between ancient Taoist wisdom, conscious embodiment and
 
 Exploring embodiment, somatic awareness, Taoist practices and conscious connection.
 
+
+<!-- SOMAROSA COURSES BANNER -->
+<div class="courses-deeper-banner">
+  <a href="https://somarosa.co.uk/courses/"
+     aria-label="Explore all Somarosa courses and trainings">
+    <img
+      src="/img/page-banners/courses-deeper-banner.png"
+      alt="Somarosa: Ready to go deeper? Explore transformative courses and journeys in vitality, sensuality, resiliency, pleasure alchemy and de-armouring. Explore all courses."
+      loading="lazy"
+    >
+  </a>
+</div>
+
+<style>
+.courses-deeper-banner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 70px auto 45px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(45, 8, 17, 0.22);
+}
+
+.courses-deeper-banner a {
+  display: block;
+  line-height: 0;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.courses-deeper-banner a:hover {
+  opacity: 0.94;
+  transform: translateY(-3px);
+}
+
+.courses-deeper-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .courses-deeper-banner {
+    margin: 45px auto 30px;
+    border-radius: 8px;
+  }
+}
+</style>
+
+
 {{< tao-seo-schema >}}
 
 {{< /access-gate >}}
