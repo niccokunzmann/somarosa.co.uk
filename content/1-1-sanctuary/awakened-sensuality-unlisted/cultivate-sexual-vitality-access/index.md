@@ -14,6 +14,119 @@ sitemap:
 featured: false
 ---
 
+<style>
+/* AWAKENED SENSUALITY CTA BANNER */
+
+.awakened-cta-banner {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  margin: 65px 0 30px;
+  padding: 55px 7%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(75, 0, 19, 0.15) 0%,
+      rgba(75, 0, 19, 0.05) 48%,
+      rgba(75, 0, 19, 0) 100%
+    ),
+    url('/images/awakened-sensuality-banner.png');
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.awakened-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 480px;
+  color: #ffcb86;
+}
+
+.awakened-cta-eyebrow {
+  font-family: Montserrat, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  color: #ffcb86;
+}
+
+.awakened-cta-content h2 {
+  font-family: TAN-PEARL, Georgia, serif;
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: normal;
+  line-height: 1.15;
+  color: #ffcb86;
+  margin: 0 0 18px;
+}
+
+.awakened-cta-content p {
+  font-family: Montserrat, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #fff0dc;
+  max-width: 420px;
+  margin-bottom: 28px;
+}
+
+.awakened-cta-button {
+  display: inline-block;
+  padding: 15px 32px;
+  background: #ffcb86;
+  color: #5b1020 !important;
+  font-family: Montserrat, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  border: 1px solid #ffcb86;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.awakened-cta-button:hover {
+  background: transparent;
+  color: #ffcb86 !important;
+  transform: translateY(-2px);
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .awakened-cta-banner {
+    min-height: 390px;
+    padding: 40px 25px;
+    background-position: 64% center;
+  }
+
+  .awakened-cta-content {
+    max-width: 85%;
+  }
+
+  .awakened-cta-content h2 {
+    font-size: 34px;
+  }
+
+  .awakened-cta-content p {
+    font-size: 13px;
+  }
+
+  .awakened-cta-button {
+    padding: 13px 22px;
+    font-size: 11px;
+  }
+}
+</style>
+
 <p class="course-eyebrow">SOMAROSA · GUIDED PRACTICE</p>
 
 <h1>Cultivate Sexual Vitality</h1>
@@ -59,6 +172,33 @@ Enjoy your practice.
 With love,
 
 **Anya**
+
 Somarosa
 
 *The blooming of embodied truth.*
+
+<!-- AWAKENED SENSUALITY PROMOTIONAL BANNER -->
+
+<div class="awakened-cta-banner">
+  <div class="awakened-cta-content">
+
+    <div class="awakened-cta-eyebrow">
+      SOMAROSA · SIX-WEEK JOURNEY
+    </div>
+
+    <h2>Ready to go deeper?</h2>
+
+    <p>
+      Imagine feeling more connected to your body, more alive in your sensuality and more confident in expressing your pleasure.
+      <br><br>
+      Awakened Sensuality is your invitation to explore what becomes possible when you give yourself permission to feel, expand and flourish.
+    </p>
+
+    <a
+      href="https://somarosa.co.uk/awakened-sensuality/"
+      class="awakened-cta-button">
+      EXPLORE AWAKENED SENSUALITY
+    </a>
+
+  </div>
+</div>
