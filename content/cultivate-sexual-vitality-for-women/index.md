@@ -16,7 +16,9 @@ featured: false
 
 {{< rawhtml >}}
 <style>
+
 /* SOMAROSA | CULTIVATE SEXUAL VITALITY */
+
 body:has(.sr-vitality) article > header {
     display: none !important;
 }
@@ -30,9 +32,9 @@ body:has(.sr-vitality) article > header {
     --sv-wine: #69283f;
     --sv-rust: #a9432d;
     --sv-orange: #d97832;
-    --sv-pearl: #a9432d;
     --sv-cream: #fad7b1;
     --sv-text: #ffcb86;
+
     width: 100%;
     max-width: 1080px;
     margin: 0 auto;
@@ -41,16 +43,17 @@ body:has(.sr-vitality) article > header {
     font-family: inherit;
 }
 
-/* MAIN CONTENT: LIGHT BACKGROUND, DARK TEXT */
+/* MAIN PAGE: DARK BACKGROUND, LIGHT TEXT */
+
 .sr-vitality .sv-content {
     width: 100%;
     padding: 0 28px;
     background: #69283f;
-    color: #38232a;
+    color: #ffcb86;
 }
 
 .sr-vitality .sv-kicker {
-    color: var(--sv-rust) !important;
+    color: #ffcb86 !important;
     font-family: Arial, sans-serif;
     font-size: 11px;
     letter-spacing: 3px;
@@ -63,11 +66,13 @@ body:has(.sr-vitality) article > header {
 .sr-vitality .sv-lead {
     max-width: 790px;
     margin: 0 auto 42px;
-    color: #38232a !important;
+    color: #fad7b1 !important;
     font-size: clamp(18px, 2vw, 21px);
     line-height: 1.85;
     text-align: center;
 }
+
+/* CONTENT COLUMNS */
 
 .sr-vitality .sv-columns {
     display: grid;
@@ -77,6 +82,8 @@ body:has(.sr-vitality) article > header {
     margin: 38px 0;
 }
 
+/* LIGHT PANELS: DARK TEXT */
+
 .sr-vitality .sv-panel {
     padding: 32px;
     background: var(--sv-cream);
@@ -84,8 +91,17 @@ body:has(.sr-vitality) article > header {
     color: #38232a;
 }
 
+.sr-vitality .sv-panel h2 {
+    color: #69283f !important;
+}
+
+.sr-vitality .sv-panel p,
+.sr-vitality .sv-panel li {
+    color: #38232a !important;
+}
+
 .sr-vitality h2 {
-    color: var(--sv-wine) !important;
+    color: #ffcb86 !important;
     font-size: clamp(24px, 3vw, 30px);
     font-weight: 400;
     line-height: 1.3;
@@ -93,7 +109,7 @@ body:has(.sr-vitality) article > header {
 }
 
 .sr-vitality p {
-    color: #38232a !important;
+    color: #fad7b1 !important;
     font-size: 16px;
     line-height: 1.85;
     margin: 0 0 17px;
@@ -102,6 +118,8 @@ body:has(.sr-vitality) article > header {
 .sr-vitality .sv-panel p:last-child {
     margin-bottom: 0;
 }
+
+/* BENEFITS LIST */
 
 .sr-vitality .sv-benefits {
     list-style: none;
@@ -130,21 +148,28 @@ body:has(.sr-vitality) article > header {
     color: var(--sv-orange);
 }
 
+/* MAIN SECTIONS: DARK BACKGROUND, LIGHT TEXT */
+
 .sr-vitality .sv-section {
     max-width: 820px;
     margin: 54px auto;
     text-align: center;
-    color: #38232a;
+    color: #fad7b1;
 }
 
 .sr-vitality .sv-section p {
     max-width: 760px;
     margin-left: auto;
     margin-right: auto;
-    color: #38232a !important;
+    color: #fad7b1 !important;
 }
 
-/* TESTIMONIAL: DARK BACKGROUND, LIGHT TEXT */
+.sr-vitality .sv-section h2 {
+    color: #ffcb86 !important;
+}
+
+/* TESTIMONIAL BLOCK */
+
 .sr-vitality .sv-testimonial {
     margin: 48px 0;
     padding: 42px 34px;
@@ -173,27 +198,28 @@ body:has(.sr-vitality) article > header {
     text-transform: uppercase;
 }
 
-/* PURCHASE: DARK BACKGROUND, LIGHT TEXT */
+/* PURCHASE BLOCK: DARK BACKGROUND, LIGHT TEXT */
+
 .sr-vitality .sv-purchase {
     margin: 55px 0 32px;
     padding: 48px 28px;
     background: var(--sv-wine);
-    color: #fff;
+    color: #fff0df;
     text-align: center;
     border-radius: 3px;
 }
 
 .sr-vitality .sv-purchase .sv-kicker {
-    color: #e9bd9c !important;
+    color: #ffcb86 !important;
 }
 
 .sr-vitality .sv-purchase h2 {
-    color: var(--sv-pearl) !important;
+    color: #ffcb86 !important;
     margin-bottom: 12px;
 }
 
 .sr-vitality .sv-price {
-    color: #f2c99f !important;
+    color: #ffcb86 !important;
     font-family: Georgia, serif;
     font-size: 48px;
     line-height: 1.2;
@@ -226,6 +252,12 @@ body:has(.sr-vitality) article > header {
     background: #fae4c9;
 }
 
+.sr-vitality .sv-purchase form span {
+    color: #f1d9d9 !important;
+}
+
+/* SIGNATURE BLOCK: LIGHT BACKGROUND, DARK TEXT */
+
 .sr-vitality .sv-signature {
     padding: 26px 0 52px;
     text-align: center;
@@ -240,42 +272,46 @@ body:has(.sr-vitality) article > header {
 }
 
 .sr-vitality .sv-signature .sv-brand {
-    color: var(--sv-rust) !important;
+    color: #a9432d !important;
     letter-spacing: 3px;
 }
 
+/* MOBILE */
+
 @media (max-width: 700px) {
-    .sr-vitality .sv-banner {
-        margin-bottom: 30px;
-    }
     .sr-vitality .sv-content {
         padding: 0 16px;
     }
+
     .sr-vitality .sv-columns {
         grid-template-columns: 1fr;
         gap: 16px;
         margin: 28px 0;
     }
+
     .sr-vitality .sv-panel {
         padding: 25px 22px;
     }
+
     .sr-vitality .sv-section {
         margin: 38px auto;
     }
+
     .sr-vitality .sv-testimonial {
         padding: 32px 22px;
         margin: 35px 0;
     }
+
     .sr-vitality .sv-purchase {
         padding: 38px 20px;
         margin-top: 40px;
     }
+
     .sr-vitality .sv-button {
         width: 100%;
         min-width: 0;
     }
 }
-</style>
 
 <div class="sr-vitality">
     <img class="sv-banner" src="/img/page-banners/cultivate-vitality-banner.png" alt="Cultivate Sexual Vitality for Women. Connect to your body, expand your vitality, empower your feminine." />
