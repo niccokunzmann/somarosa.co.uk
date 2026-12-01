@@ -260,7 +260,7 @@ featured: false
 
 </div>
 
-
+{{< rawhtml >}}
 <!-- AWAKENED SENSUALITY PROMOTIONAL BANNER -->
 
 <div class="ss-awakened-banner">
@@ -288,5 +288,5 @@ featured: false
         </a>
 
     </div>
-
+{{< /rawhtml >}}
 </div>
