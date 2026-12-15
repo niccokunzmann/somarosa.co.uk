@@ -16,26 +16,130 @@ featured: false
 
 <p class="course-lead">This week is an invitation to soften, slow down and bring compassion to the parts of you that may hold shame, unspoken desire or resistance. We begin gently, allowing breath and sound to support a deeper felt sense of presence.</p>
 
+
+<!-- SELF-HEALING JOURNAL -->
+<section class="journal-resource">
+
+  <p class="course-eyebrow">YOUR WEEK TWO JOURNAL</p>
+
+  <h2>Self-Healing Journey of Loving My Sexual Palace</h2>
+
+  <p>
+    Journal workbook of self-acceptance, safety, sexuality and reclamation.
+  </p>
+
+  <p>
+    This journal is an invitation to explore your relationship with your
+    yoni, your sexuality, your boundaries and your capacity to receive
+    pleasure - and uncovering your belief systems that have brought you to where you're at oday and reviewing how you'd like to cultivate your relationship with your sexuality.
+  </p>
+
+  <p>
+    This workbook is for you to work through periodically throughout the course, as and when you feel called to. You can print it out or write out the questions in your own journal.
+  </p>
+
+  <div class="journal-buttons">
+
+    <a href="/self-healing-sexuality-journal.pdf"
+       target="_blank"
+       rel="noopener"
+       class="journal-button">
+       OPEN JOURNAL
+    </a>
+
+    <a href="/self-healing-sexuality-journal.pdf"
+       download="Somarosa-Self-Healing-Journal.pdf"
+       class="journal-button journal-button-outline">
+       DOWNLOAD PDF
+    </a>
+
+  </div>
+
+  <div class="journal-viewer">
+    <iframe
+      src="/self-healing-sexuality-journal.pdf#toolbar=1&navpanes=0"
+      width="100%"
+      height="750"
+      style="border:0;"
+      loading="lazy"
+      title="Somarosa Self-Healing Journal">
+    </iframe>
+  </div>
+
+</section>
+
+<style>
+.journal-resource {
+  margin: 45px 0;
+  padding: 30px;
+  background: #f8eee2;
+  border-radius: 12px;
+  color: #753e46;
+}
+
+.journal-resource h2 {
+  color: #753e46;
+  margin-bottom: 18px;
+}
+
+.journal-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.journal-button {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #9f3946;
+  color: #ffcb86 !important;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.journal-button:hover {
+  opacity: 0.85;
+}
+
+.journal-button-outline {
+  background: transparent;
+  border: 1px solid #9f3946;
+  color: #9f3946 !important;
+}
+
+.journal-viewer {
+  margin-top: 30px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+@media (max-width: 600px) {
+  .journal-resource {
+    padding: 18px;
+  }
+
+  .journal-viewer iframe {
+    height: 550px;
+  }
+}
+</style>
+
 <!-- WEEK TWO VIDEO INTRO -->
 <div style="position:relative;padding-top:56.25%;"><iframe src="https://player.mediadelivery.net/embed/819148/a7605e26-4e41-4dc5-a76e-c38072319e8d?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe></div>
 
-## Part 1: Resourcing from the Body
+## Resourcing from the Body
 
-Begin with gentle breathing and sounding. Let the body soften rather than asking it to do more. Allow a felt-sense meditation to unfold at a pace that feels comfortable.
+Drawing from last week, begin with gentle breathing and sounding to calm your system and ground into the current space you're in. Let the body soften rather than asking it to do more. Allow a felt-sense meditation to unfold at a pace that feels comfortable.
 
-You may explore a soft VUUUU sound on the exhale, noticing the vibration and allowing the out-breath to lengthen naturally. There is no need to push, strain or make the sound louder than feels right.
+You may want to exhale with a "VUUUU" sound as we did last week to stimulate the vagus nerve and reset your system. Notice the vibration and allowing the out-breath to lengthen naturally. There is no need to push, strain or make the sound louder than what comes out naturally.
 
-## Guided practice: Shakti Meditation
 
-35 minutes
-
-Move from gentle VUUUU exhales into the Shakti meditation. Keep the practice soft and responsive. Let your body choose whether to make sound, remain quiet, move or rest.
-
-<div style="position:relative;padding-top:56.25%;margin:24px 0;border-radius:12px;overflow:hidden;">
-  <iframe src="https://player.mediadelivery.net/embed/819148/1a8c15fb-a15f-40d8-98d0-89e42d01cc4f?autoplay=true&loop=false&muted=true&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;left:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;fullscreen;" allowfullscreen="true"></iframe>
-</div>
-
-## Part 2: Meeting the parts that hold you back
+## Meeting the parts that hold you back
 
 Our focus now turns towards bringing compassion to shame, desire and internal resistance. This is not about forcing yourself to become more open or pushing past your boundaries. It is an opportunity to listen to what is present and understand what different parts of you may need.
 
