@@ -449,8 +449,9 @@ layout: "single"
     <p><strong>Duration:</strong> 1 hour</p>
     <p>This Gestalt-inspired exploration invites you to listen inwardly and create a dialogue between your Yoni and your heart. Allow yourself to become curious about what each part may be holding, needing or communicating.</p>
     <p>You might explore the relationship between feminine and masculine aspects within yourself, or simply listen to what your Yoni needs. There is no correct answer and nothing to fix. Let your own experience guide you.</p>
-    <h3>Week 1 Gestalt: A Conversation Between Your Heart and Yoni</h3>
-    <p>This guided Gestalt practice invites you into an intimate inner conversation between your heart and your Yoni. Through gentle awareness and dialogue, explore what these parts of yourself may wish to express, what they need from one another and how you can begin to nurture a deeper relationship between them.</p>
+ 
+    <p>This guided Gestalt practice invites you into an intimate inner conversation between your heart and your Yoni. This is a brilliant starting point for your sexual reclamation and healing journey - that each touch, connection and decision you make surrounding your body, sexuality, yoni - you have an inner framework to check in with and ask yourself "Does this align with what my heart and/or yoni expressed they needed or desired?"
+    Through this dialogue, explore what these parts of yourself may wish to express, what they need from one another and how you can begin to nurture a deeper relationship between them.</p>
     <p>Approach this exploration with curiosity rather than expectation. Allow each part to have a voice, listen without judgement and give yourself permission to discover whatever arises at your own pace.</p>
   </section>
 
