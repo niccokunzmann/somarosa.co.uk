@@ -2,6 +2,7 @@
 title: "Yoni De-Armouring and Sexual Reclamation"
 description: "A Somarosa course understanding yoni de-armouring, safety, consent, preparation, self-care and integration."
 slug: "yoni-dearmouring"
+url: "/courses/unlisted-courses/yoni-dearmouring/"
 date: 2026-12-14
 draft: false
 # Optional Hugo settings. Remove or adjust these if your Tella theme uses different front-matter fields.
@@ -15,8 +16,8 @@ layout: "single"
   --sr-rose: #9f5255;
   --sr-gold: #ffcb86;
   --sr-cream: #fff8ef;
-  --sr-ink: #ffcb86;
-  --sr-muted: #ffcb86;
+  --sr-ink: #66343a;
+  --sr-muted: #80545a;
   color: var(--sr-ink);
   max-width: 980px;
   margin: 0 auto;
@@ -172,8 +173,10 @@ layout: "single"
   border-radius: 10px;
   padding: clamp(1.2rem, 3vw, 2rem);
   margin: 1.6rem 0;
-  color: var(--sr-ink);
+  color: #66343a;
 }
+.somarosa-yoni .sr-pdf-resource p,
+.somarosa-yoni .sr-pdf-resource .sr-small { color: #66343a; }
 .somarosa-yoni .sr-pdf-resource h3 {
   color: var(--sr-burgundy);
   margin: 0 0 .6rem;
@@ -247,12 +250,14 @@ layout: "single"
         <iframe src="/yoni-egg-care.pdf#toolbar=1&amp;navpanes=0" loading="lazy" title="Somarosa Yoni Egg Care Guide"></iframe>
       </div>
     </div>
-    <p>What's covered:
-Understanding Yoni De-Armouring
-Core Safety Principles
-Crystal Yoni Eggs: Traditions & Safety
-Choosing a Yoni Egg
-Cleaning, Hygiene & Storage</p>
+    <p><strong>What's covered:</strong></p>
+    <ul>
+      <li>Understanding Yoni De-Armouring</li>
+      <li>Core Safety Principles</li>
+      <li>Crystal Yoni Eggs: Traditions &amp; Safety</li>
+      <li>Choosing a Yoni Egg</li>
+      <li>Cleaning, Hygiene &amp; Storage</li>
+    </ul>
   </section>
 
   <hr class="sr-rule">
@@ -318,9 +323,9 @@ Cleaning, Hygiene & Storage</p>
     <p><strong>Duration:</strong> 1 hour</p>
     <p>This Gestalt-inspired exploration invites you to listen inwardly and create a dialogue between your Yoni and your heart. Allow yourself to become curious about what each part may be holding, needing or communicating.</p>
     <p>You might explore the relationship between feminine and masculine aspects within yourself, or simply listen to what your Yoni needs. There is no correct answer and nothing to fix. Let your own experience guide you.</p>
- 
-    <p>This guided Gestalt practice invites you into an intimate inner conversation between your heart and your Yoni. This is a brilliant starting point for your sexual reclamation and healing journey - that each touch, connection and decision you make surrounding your body, sexuality, yoni - you have an inner framework to check in with and ask yourself "Does this align with what my heart and/or yoni expressed they needed or desired?"
-    Through this dialogue, explore what these parts of yourself may wish to express, what they need from one another and how you can begin to nurture a deeper relationship between them.</p>
+
+    <p>This guided Gestalt practice invites you into an intimate inner conversation between your heart and your Yoni. This is a brilliant starting point for your sexual reclamation and healing journey: with each touch, connection and decision you make surrounding your body, sexuality and Yoni, you have an inner framework to check in with and ask yourself, "Does this align with what my heart and/or Yoni expressed they needed or desired?"</p>
+    <p>Through this dialogue, explore what these parts of yourself may wish to express, what they need from one another and how you can begin to nurture a deeper relationship between them.</p>
     <p>Approach this exploration with curiosity rather than expectation. Allow each part to have a voice, listen without judgement and give yourself permission to discover whatever arises at your own pace.</p>
   </section>
 
@@ -368,7 +373,7 @@ Cleaning, Hygiene & Storage</p>
       <li>Avoid repeating an intense practice simply to recreate a sensation or emotional response.</li>
       <li>Seek professional support if distress, pain or other symptoms persist.</li>
     </ul>
-    <div class="sr-callout-dark"><strong>REST IS PART OF THE PRACTICE.</strong>Integration does not need to be rushed.</div>
+    <div class="sr-callout-dark"><strong>REST IS PART OF THE PRACTICE.</strong> Integration does not need to be rushed.</div>
   </section>
 
   <hr class="sr-rule">
