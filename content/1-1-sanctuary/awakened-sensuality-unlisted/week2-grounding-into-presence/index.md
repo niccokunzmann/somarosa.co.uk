@@ -93,23 +93,6 @@ Keep the practice gentle. Emotional release is not something to manufacture, and
     or write out the questions in your own journal.
   </p>
 
-  <div class="journal-buttons">
-
-    <a href="/self-healing-sexuality-journal.pdf"
-       target="_blank"
-       rel="noopener"
-       class="journal-button">
-       OPEN JOURNAL
-    </a>
-
-    <a href="/self-healing-sexuality-journal.pdf"
-       download="Somarosa-Self-Healing-Journal.pdf"
-       class="journal-button journal-button-outline">
-       DOWNLOAD PDF
-    </a>
-
-  </div>
-
   <div class="journal-viewer">
     <iframe
       src="/self-healing-sexuality-journal.pdf#toolbar=1&navpanes=0"
