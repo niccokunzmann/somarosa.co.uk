@@ -15,8 +15,8 @@ layout: "single"
   --sr-rose: #9f5255;
   --sr-gold: #ffcb86;
   --sr-cream: #fff8ef;
-  --sr-ink: #442b2d;
-  --sr-muted: #76585a;
+  --sr-ink: #ffcb86;
+  --sr-muted: #ffcb86;
   color: var(--sr-ink);
   max-width: 980px;
   margin: 0 auto;
@@ -232,143 +232,6 @@ layout: "single"
     <div class="sr-brand">Somarosa</div>
   </header>
 
-  <div class="sr-intro">
-    This learning space brings together educational guidance, practical preparation, consent and safety principles, and guided practices. Move through the material in your own time. You are always free to pause, adapt or choose not to participate.
-  </div>
-
-  <div class="sr-callout-dark">
-    <strong>Your nervous system needs capacity, not more pushing.</strong>
-    Your body belongs to you. Your body's boundaries matter. This is the time to listen deeper to the needs our body and yoni is communicating to us. You need never push through pain, distress or uncertainty.
-  </div>
-
-  <section class="sr-section" id="understanding">
-    <h2>Understanding Yoni De-Armouring</h2>
-    <p class="sr-kicker">A body-aware approach to sensation, choice and self-connection.</p>
-    <p>Yoni de-armouring is a term used by some practitioners to describe body-awareness and somatic practices focused on the pelvic area, sensation, boundaries and the relationship with sexuality. Different schools and practitioners use the term in different ways.</p>
-    <p>Within this course, we approach the subject as an invitation to develop a more conscious and compassionate relationship with the body through awareness, self-exploration, choice and care.</p>
-    <p>A gentle, non-invasive approach may support participants to explore:</p>
-    <ul>
-      <li>Awareness of pelvic-floor tension, movement and relaxation.</li>
-      <li>Connection with bodily sensations and interoception: noticing internal signals.</li>
-      <li>Personal boundaries, choice and consent.</li>
-      <li>Emotional responses without pressure to interpret, change or release them.</li>
-      <li>A more compassionate relationship with sexuality, sensuality and pleasure.</li>
-      <li>Greater awareness of how past experiences, stress and protective responses may influence our relationship with the body.</li>
-    </ul>
-    <div class="sr-callout">
-      <strong>An important distinction</strong><br>
-      Some practitioners describe de-armouring as releasing stored trauma or emotional holding within the body. Past experiences can influence nervous-system responses, muscle tension and bodily sensations, but there is no established medical evidence that trauma is physically stored in the yoni or that de-armouring releases it. Emotional responses during body-based practices do not necessarily indicate that trauma is being released.
-    </div>
-    <h3>Understanding the word Yoni</h3>
-    <p>Yoni is a Sanskrit word with several meanings and associations, including womb, uterus, vulva, vagina, source, origin and place of birth. In Tantric and spiritual traditions, it is also understood symbolically as the sacred feminine source of life, creation and generative energy.</p>
-    <p>Throughout this course, we use the word yoni to encompass physical, personal and symbolic understandings of this intimate part of the body.</p>
-    <p>Every woman's relationship with her body and its terminology is personal. If you have had a hysterectomy, you can still explore your relationship with your vulva, vagina and pelvic floor. If you do not resonate with the word yoni, you are welcome to use vulva, vagina, pelvic space or another term that feels comfortable and meaningful to you.</p>
-    <div class="sr-callout"><strong>This work is about your relationship with your body, not about fitting into a particular definition of womanhood or femininity.</strong></div>
-    <p>Our approach acknowledges the anatomy of the vulva, vagina and pelvic floor, alongside the energetic and symbolic understanding of the womb space found in Taoist and Tantric traditions. These spiritual frameworks are not medical descriptions.</p>
-  </section>
-
-  <hr class="sr-rule">
-
-  <section class="sr-section" id="safety">
-    <h2>Core Safety Principles</h2>
-    <p class="sr-kicker">Choice, comfort and consent come before any practice.</p>
-    <ul>
-      <li>Participation is always optional. You can pause, modify, skip or stop an exercise at any time.</li>
-      <li>Never force the vulva, vagina or pelvic floor, and never push through pain, resistance or distress.</li>
-      <li>There is no required emotional release and no single correct response.</li>
-      <li>Do not use intensity, tears, shaking or strong sensations as a measure of progress.</li>
-      <li>Work within a range that feels comfortable, manageable and freely chosen.</li>
-      <li>Avoid practices when intoxicated or when you are unable to make clear, freely given choices.</li>
-      <li>If you are acutely unwell or have symptoms that need medical assessment, postpone the practice and seek appropriate advice.</li>
-      <li>Allow time for rest and integration. More practice is not always better.</li>
-      <li>Use language that supports agency: you get to choose what happens to your body.</li>
-    </ul>
-    <div class="sr-callout-dark"><strong>YOU ARE ALWAYS IN CONTROL</strong>Your body, your boundaries, your pace and your choice.</div>
-  </section>
-
-  <hr class="sr-rule">
-
-  <section class="sr-section" id="professional-advice">
-    <h2>When to Seek Professional Advice</h2>
-    <p class="sr-kicker">Some circumstances call for individual guidance before intimate or internal practices.</p>
-    <p>This course does not replace individual medical advice. If you have a health concern, symptoms or uncertainty about whether a practice is appropriate for you, speak with a suitably qualified healthcare professional before proceeding.</p>
-    <div class="sr-table-wrap">
-      <table>
-        <thead><tr><th>Circumstance</th><th>Safer approach</th></tr></thead>
-        <tbody>
-          <tr><td>Pregnancy</td><td>Seek advice from your maternity-care professional before undertaking intimate or pelvic practices.</td></tr>
-          <tr><td>Active infection, thrush, STI symptoms, genital herpes outbreak or open sores</td><td>Avoid intimate contact with the affected area and seek appropriate medical assessment and treatment.</td></tr>
-          <tr><td>Unexplained vaginal bleeding</td><td>Pause intimate practices and seek medical assessment.</td></tr>
-          <tr><td>Recent childbirth or pelvic surgery</td><td>Follow your clinician's recovery guidance and obtain clearance before resuming practices.</td></tr>
-          <tr><td>Pelvic pain, painful penetration or suspected vaginismus</td><td>Seek assessment from a gynaecologist or pelvic-health physiotherapist. Do not try to work through pain.</td></tr>
-          <tr><td>Pelvic organ prolapse or another diagnosed pelvic condition</td><td>Ask your treating clinician whether specific practices are appropriate for you.</td></tr>
-          <tr><td>IUD or other gynaecological considerations</td><td>Seek individual advice where a practice may involve internal contact or affect comfort.</td></tr>
-          <tr><td>History of sexual trauma or dissociation</td><td>This history does not automatically rule out body-based practices. Prioritise choice, predictability, pacing and access to appropriate support. Stop if you feel overwhelmed or disconnected.</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <hr class="sr-rule">
-
-  <section class="sr-section" id="crystal-eggs">
-    <h2>Crystal Yoni Eggs: Traditions &amp; Safety</h2>
-    <p class="sr-kicker">Understanding traditional symbolism and making informed choices.</p>
-    <p>Crystal eggs are used in some contemporary spiritual and Tantric-inspired practices. Different stones are associated with particular qualities in spiritual and commercial traditions. These associations are symbolic beliefs, not scientifically established therapeutic effects.</p>
-    <div class="sr-table-wrap">
-      <table>
-        <thead><tr><th>Crystal</th><th>Traditional symbolic association</th></tr></thead>
-        <tbody>
-          <tr><td>Rose Quartz</td><td>Self-love, compassion and unconditional love.</td></tr>
-          <tr><td>Nephrite Jade</td><td>Vitality, balance and traditional feminine practices.</td></tr>
-          <tr><td>Black Obsidian</td><td>Grounding, reflection and shadow work.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="sr-callout-dark"><strong>COURSE-SPECIFIC GUIDANCE</strong>In this course, crystal yoni eggs are used externally only. Do not insert the crystal vaginally as part of these course practices.</div>
-    <p>If you choose to purchase a crystal, consider the supplier's reputation, material information and product finish. Inspect it before use. Do not use a stone that is chipped, cracked, rough, flaking or otherwise damaged. Natural stones may have imperfections and may not be non-porous or suitable for intimate use.</p>
-    <p>Crystal products are not medical devices or treatments. Do not use them to diagnose or treat pelvic-floor, gynaecological or sexual-health conditions.</p>
-  </section>
-
-  <hr class="sr-rule">
-
-  <section class="sr-section" id="buying">
-    <h2>Choosing a Crystal</h2>
-    <p class="sr-kicker">Research the product and make your own informed decision.</p>
-    <ul>
-      <li>Look for a reputable supplier with clear product and material information.</li>
-      <li>Ask whether the stone has been dyed, coated, chemically treated or enhanced.</li>
-      <li>Check the finish carefully for chips, cracks, sharp edges or rough areas.</li>
-      <li>Do not assume that a natural gemstone is automatically suitable for intimate use.</li>
-      <li>Follow the external-only course guidance.</li>
-    </ul>
-    <p><strong>Personal recommendation:</strong> I personally love Polar Jade Eggs. Please research the product and decide whether it is appropriate for you.</p>
-    <ul>
-      <li><a href="https://www.amazon.com/Polar-Jade-Gemstones-Instructions-Nephrite/dp/B01L6OWBCI/" target="_blank" rel="noopener noreferrer">Polar Jade Eggs – Amazon</a></li>
-      <li><a href="https://www.blissyonieggs.com/" target="_blank" rel="noopener noreferrer">Bliss Yoni Eggs</a></li>
-      <li><a href="https://yoniegg.com/" target="_blank" rel="noopener noreferrer">YoniEgg.com</a></li>
-      <li><a href="https://theyoniverse.com/product/nephrite-jade-yoni-egg/" target="_blank" rel="noopener noreferrer">The Yoniverse – Nephrite Jade Yoni Egg</a></li>
-    </ul>
-    <p class="sr-small">These are personal references, not sponsored endorsements or clinical recommendations. Availability and product details may change. Please assess products independently.</p>
-  </section>
-
-  <hr class="sr-rule">
-
-  <section class="sr-section" id="hygiene">
-    <h2>Cleaning, Hygiene &amp; Storage</h2>
-    <p class="sr-kicker">Keep intimate care simple, gentle and cautious.</p>
-    <ul>
-      <li>Inspect any item before and after use. Do not use it if the surface is damaged, rough or difficult to clean.</li>
-      <li>Follow the manufacturer's care instructions, while remembering that these are not a substitute for independent hygiene guidance.</li>
-      <li>Avoid harsh household disinfectants, fragranced products and substances that may irritate sensitive skin.</li>
-      <li>Do not boil natural crystals. Heat and sudden temperature changes may damage some stones.</li>
-      <li>Do not assume that tea-tree oil, lavender essential oil or apple-cider vinegar sanitises an intimate product. These are not necessary or proven sanitising methods and may irritate tissue.</li>
-      <li>Keep externally used items clean and completely dry before storing them separately in a clean pouch or container.</li>
-      <li>Do not share intimate products.</li>
-    </ul>
-    <div class="sr-callout"><strong>Vaginal hygiene</strong><br>The vagina is self-cleaning. Gently wash the external vulva with water. Avoid fragranced products or other substances if they cause irritation. If you notice unusual discharge, odour, itching, pain or other new symptoms, seek advice from a healthcare professional.</div>
-    <p>Cleaning does not make a porous, damaged or unsuitable gemstone sterile. This course uses crystal eggs externally only.</p>
-  </section>
 
   <section class="sr-section" id="yoni-egg-care-guide">
     <h2>Your Yoni Egg Care Guide</h2>
@@ -384,6 +247,12 @@ layout: "single"
         <iframe src="/yoni-egg-care.pdf#toolbar=1&amp;navpanes=0" loading="lazy" title="Somarosa Yoni Egg Care Guide"></iframe>
       </div>
     </div>
+    <p>What's covered:
+Understanding Yoni De-Armouring
+Core Safety Principles
+Crystal Yoni Eggs: Traditions & Safety
+Choosing a Yoni Egg
+Cleaning, Hygiene & Storage</p>
   </section>
 
   <hr class="sr-rule">
