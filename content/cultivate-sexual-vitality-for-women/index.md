@@ -93,7 +93,7 @@ color: #ffcb86 !important;
 }
 
 .sr-vitality p {
-    color: #fad7b1 !important;
+    color: #38232a !important;
     font-size: 16px;
     line-height: 1.85;
     margin: 0 0 17px;
