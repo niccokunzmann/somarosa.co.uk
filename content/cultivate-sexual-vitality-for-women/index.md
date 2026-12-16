@@ -102,7 +102,7 @@ color: #ffcb86 !important;
     color: #69283f !important;
 }
 .sr-vitality .sv-panel p {
-  color: #fad7b1 !important;
+  color: #38232a  !important;
 }
 .sr-vitality .sv-panel p:last-child {
     margin-bottom: 0;
